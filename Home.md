@@ -11,9 +11,9 @@ Versioning is handled via [`versions.json`](./Versions).
 
 # Manifests
 ### [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
-Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types. All enums start count at 1. All categorisation data is provided both as an enum and a string.
+Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
 ### [DeepsightMomentDefinition](./DeepsightMomentDefinition)
-A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event. All are guaranteed names, descriptions, and icons. 
+A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event.
 ### [DeepsightDropTableDefinition](./DeepsightDropTableDefinition)
 Details on what weapons drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
