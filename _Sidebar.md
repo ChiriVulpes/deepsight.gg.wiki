@@ -3,13 +3,13 @@
 
 # Manifests
 **[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
-Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
+Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
 
 **[DeepsightMomentDefinition](./DeepsightMomentDefinition)**  
-A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event.
+A moment in time for Destiny 2 — an expansion, a season, an additional DLC, or an event.
 
 **[DeepsightDropTableDefinition](./DeepsightDropTableDefinition)**  
-Details on what weapons drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
+Drop tables by activity, down to the encounter, including challenge & drop rotations.
 
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
 A list of wallpapers & screenshots for each moment.
