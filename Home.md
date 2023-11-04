@@ -6,6 +6,9 @@ You can access the current manifest versions:
 
 If you use these, please credit and link to [deepsight.gg](https://deepsight.gg)! It's not actually a requirement, but it would be super appreciated!
 
+# Handling updates/versioning
+Versioning is handled via [`versions.json`](./Versions).
+
 # Manifests
 - [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
 - [DeepsightMomentDefinition](./DeepsightMomentDefinition)
