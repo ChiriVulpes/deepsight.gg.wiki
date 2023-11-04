@@ -1,6 +1,13 @@
 ### [Overview](./Home)
 ### [Handling updates/versioning](./Versions)
 
+# Types for Typescript developers
+**[Interfaces](./Interfaces)**  
+Interfaces for all the manifests listed below.
+
+**[Enums](./Enums)**  
+Exhaustive enums for all nameable definitions in the Destiny manifest.
+
 # Manifests
 **[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
 Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
@@ -13,7 +20,3 @@ Drop tables by activity, down to the encounter, including challenge & drop rotat
 
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
 A list of wallpapers & screenshots for each moment.
-
-# Other stuff
-**[Enums](./Enums)**  
-Exhaustive enums for all nameable definitions in the Destiny manifest.
