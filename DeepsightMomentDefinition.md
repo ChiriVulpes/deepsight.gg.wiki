@@ -5,6 +5,7 @@ declare interface DeepsightMomentDefinition {
 	id: string;
 	displayProperties: Partial<DestinyDisplayPropertiesDefinition>;
 	iconWatermark?: string;
+	iconWatermarkShelved?: string;
 	/**
 	 * For events, the event card hash. If there isn't an event card, `true`
 	 */
