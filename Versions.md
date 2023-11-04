@@ -4,6 +4,7 @@ The individual versions for all manifests. You can update your copies of the dee
 ```ts
 declare interface DeepsightVersionsDefinition {
   "Destiny2/Manifest": string;
-  [key: string]: number;
+  deepsight: number;
+  [manifest: string]: number;
 }
 ```
