@@ -19,6 +19,6 @@ declare interface DeepsightMomentDefinition {
 	 * You should render these items with this moment's `iconWatermark`.
 	 */
 	itemHashes?: number[];
-	hash: number; // this field should appear but doesn't yet, it's bugged i'll fix it in a bit
+	hash: number;
 }
 ```
