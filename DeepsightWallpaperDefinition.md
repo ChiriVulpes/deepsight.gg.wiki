@@ -2,5 +2,14 @@
 A list of wallpapers & screenshots for each moment. Some moments do not have wallpapers.
 
 ```ts
-declare type DeepsightWallpaperDefinition = string[];
+export declare interface DeepsightWallpaperDefinition {
+	/**
+	 * A `DeepsightMomentDefinition` hash.
+	 */
+	hash: number;
+	/**
+	 * Wallpaper URLs. Each is an absolute (full) URL.
+	 */
+	wallpapers: string[];
+}
 ```
