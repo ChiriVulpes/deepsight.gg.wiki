@@ -2,6 +2,7 @@
 A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event. All are guaranteed names, descriptions, and icons. These are mostly just definitions for `iconWatermarks`.
 ```ts
 declare interface DeepsightMomentDefinition {
+	hash: number;
 	id: string;
 	displayProperties: Partial<DestinyDisplayPropertiesDefinition>;
 	iconWatermark?: string;
@@ -10,7 +11,6 @@ declare interface DeepsightMomentDefinition {
 	 * For events, the event card hash. If there isn't an event card, `true`
 	 */
 	event?: true | number; // true if the event doesn't have an event card
-	eventCard?: DestinyEventCardDefinition;
 	expansion?: true;
 	season?: number;
 	year?: number;
@@ -20,6 +20,5 @@ declare interface DeepsightMomentDefinition {
 	 * You should render these items with this moment's `iconWatermark`.
 	 */
 	itemHashes?: number[];
-	hash: number;
 }
 ```
