@@ -4,7 +4,7 @@ A moment in time for Destiny 2 — either an expansion, a season, an additional 
 declare interface DeepsightMomentDefinition {
 	hash: number;
 	id: string;
-	displayProperties: Partial<DestinyDisplayPropertiesDefinition>;
+	displayProperties: DeepsightDisplayPropertiesDefinition;
 	iconWatermark?: string;
 	iconWatermarkShelved?: string;
 	/**
