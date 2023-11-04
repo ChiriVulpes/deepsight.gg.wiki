@@ -9,6 +9,12 @@ If you use these, please credit and link to [deepsight.gg](https://deepsight.gg)
 # Handling updates/versioning
 Versioning is handled via [`versions.json`](./Versions).
 
+# Types for Typescript developers
+### [Interfaces](./Interfaces)
+Interfaces for all the manifests listed below.
+### [Enums](./Enums)
+Exhaustive enums for all nameable definitions in the Destiny manifest.
+
 # Manifests
 ### [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
 Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
@@ -18,5 +24,3 @@ A moment in time for Destiny 2 — either an expansion, a season, an additional 
 Details on what items drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
 A list of wallpapers & screenshots for each moment.
-### [Enums](./Enums)
-Exhaustive enums for all nameable definitions in the Destiny manifest.
