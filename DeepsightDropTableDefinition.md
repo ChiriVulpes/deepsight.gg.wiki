@@ -22,7 +22,7 @@ declare interface DeepsightDropTableDefinition {
 	/**
 	 * Partial display properties. Not all fields are guaranteed to be provided.
 	 */
-	displayProperties?: Partial<DestinyDisplayPropertiesDefinition>;
+	displayProperties?: DeepsightDisplayPropertiesDefinition;
 	/**
 	 * A drop table used as the base drop table for all encounters. Encounter-specific drop tables may override this.
 	 */
@@ -49,7 +49,7 @@ declare interface DeepsightDropTableEncounterDefinition {
 	/**
 	 * Every encounter is guaranteed to have a partial display properties object.
 	 */
-	displayProperties: Partial<DestinyDisplayPropertiesDefinition>;
+	displayProperties: DeepsightDisplayPropertiesDefinition;
 	/**
 	 * Determines the way that this encounter's drop table should be applied to the base activity drop table.
 	 * - "replace" = this encounter-specific drop table should be used instead of the base drop table.
