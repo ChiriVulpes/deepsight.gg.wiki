@@ -1,7 +1,12 @@
 <sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/Interfaces.d.ts) // [live on deepsight.gg](https://deepsight.gg/manifest/Interfaces.d.ts)</sup>  
-Typescript types for deepsight.gg manifests.
+Typescript types for deepsight.gg manifests. 
 
-### DeepsightPlugCategorisation manifest types
+These types can be used in any of multiple ways:
+- Manually dropping them into your project (may go out of date)
+- Depending on the manifest branch as a submodule
+- Using an install script to keep them up to date
+
+## DeepsightPlugCategorisation manifest types
 These types are kept separate from the main interfaces due to them containing enums and such.
 
 #### `DeepsightPlugCategorisation.ts`
