@@ -4,15 +4,17 @@ Details on what weapons drop from where, down to the encounter, with knowledge o
 As the game's activities aren't very consistent with how they hand out drops, these definitions can cover a lot of different situations, so even with the information it will take a bit to write something that uses it effectively.
 
 ```ts
-declare interface DeepsightDropTableDefinition {
+export declare interface DeepsightDropTableDefinition {
 	/**
 	 * `DestinyActivityDefinition` hash.
-	 * Refers to the version of the raid that's always available.
+	 * Refers to the version of the activity that's always available.
 	 */
 	hash: number;
 	/**
 	 * `DestinyActivityDefinition` hash.
-	 * Refers to the version of the raid that rotates in and has all challenges available (if different.)
+	 * Refers to the version of the activity that rotates in (if different.)
+	 * 
+	 * In the case of raids, this refers to the activity definition that lists all challenges available.
 	 */
 	rotationActivityHash?: number;
 	/**
@@ -39,17 +41,35 @@ declare interface DeepsightDropTableDefinition {
 	 * If challenges or drops rotate, this field will be filled.
 	 */
 	rotations?: DeepsightDropTableRotationsDefinition;
+
+	/**
+	 * If this activity is only available for a certain period of time, this specifies whether it's available as a rotator or whether it's a repeatable activity (IE, the most recent ones)
+	 */
+	availability?: "rotator" | "repeatable";
+	/**
+	 * A datetime string in the ISO format, yyyy-mm-ddThh:mm:ssZ, representing the time when this activity will no longer be available
+	 */
+	endTime?: ISOString;
 }
 
-declare interface DeepsightDropTableEncounterDefinition {
+export declare interface DeepsightDropTableEncounterDefinition {
 	/**
 	 * Phase hashes are based on data from `characterProgressions.milestones[milestone hash].activities[activity index].phases`
 	 */
-	phaseHash: number;
+	phaseHash?: number;
+	/**
+	 * True if this is a traversal phase (not a real encounter)
+	 */
+	traversal?: true;
 	/**
 	 * Every encounter is guaranteed to have a partial display properties object.
 	 */
-	displayProperties: DeepsightDisplayPropertiesDefinition;
+	displayProperties: DeepsightDisplayPropertiesDefinition & {
+		/**
+		 * An alternative title for the encounter, generally wordier.
+		 */
+		directive?: string;
+	};
 	/**
 	 * Determines the way that this encounter's drop table should be applied to the base activity drop table.
 	 * - "replace" = this encounter-specific drop table should be used instead of the base drop table.
@@ -63,7 +83,7 @@ declare interface DeepsightDropTableEncounterDefinition {
 	dropTable?: Record<number, DeepsightDropTableDropDefinition>;
 }
 
-declare interface DeepsightDropTableMasterDefinition {
+export declare interface DeepsightDropTableMasterDefinition {
 	/**
 	 * `DestinyActivityDefinition` hash for the master activity.
 	 */
@@ -72,9 +92,13 @@ declare interface DeepsightDropTableMasterDefinition {
 	 * A non-rotating drop table of items from the master activity.
 	 */
 	dropTable?: Record<number, DeepsightDropTableDropDefinition>;
+	/**
+	 * If this activity is only available for a certain period of time, this specifies whether it's available as a rotator or whether it's a repeatable activity (IE, the most recent ones)
+	 */
+	availability?: "rotator" | "repeatable";
 }
 
-declare interface DeepsightDropTableDropDefinition {
+export declare interface DeepsightDropTableDropDefinition {
 	/**
 	 * `DestinyInventoryItemDefinition` hash representing a quest item required for this drop to drop.
 	 */
@@ -83,25 +107,46 @@ declare interface DeepsightDropTableDropDefinition {
 	 * `DestinyInventoryItemDefinition` hashes representing a list of items required for this drop to drop.
 	 */
 	requiresItems?: number[];
+	/**
+	 * `true` if this item is only available for purchase in an end-of-activity cache.
+	 */
+	purchaseOnly?: true;
 }
 
-declare interface DeepsightDropTableRotationsDefinition {
+export declare interface DeepsightDropTableRotationsDefinition {
 	/**
-	 * Unix timestamp (ms) of a Destiny reset, referring to the following week's rotation.
+	 * A datetime string in the ISO format, yyyy-mm-ddThh:mm:ssZ, representing the time the rotations start from.
 	 */
-	anchor: number;
+	anchor: ISOString;
 	/**
-	 * `DestinyInventoryItemDefinition` hashes.
-	 * The first drop will be the active drop during the week of the anchor reset, then the next drop the next week,
+	 * Whether this rotation is daily or weekly.
+	 */
+	interval: "daily" | "weekly";
+	/**
+	 * The current index into `drops`, `masterDrops`, and `challenges`. This will no longer be valid when the interval ends.
+	 * 
+	 * This can't be used directly as an index into the arrays, and must first be normalised to the respective array's length.
+	 * IE: `drops[current % drops.length]`
+	 */
+	current: number;
+	/**
+	 * A datetime string in the ISO format, yyyy-mm-ddThh:mm:ssZ, representing the time the current rotation will change to the next one.
+	 */
+	next: ISOString;
+	/**
+	 * An array of drop table objects (containing all possible drops) or `DestinyInventoryItemDefinition` hashes (for a single drop).
+	 * 
+	 * The first item in the array will be the active drop(s) during the week of the anchor reset, then the next drop the next week,
 	 * and so on until all drops are exhausted. At that point, it cycles back to the first drop.
 	 */
-	drops?: number[];
+	drops?: (Record<number, DeepsightDropTableDropDefinition> | number)[];
 	/**
-	 * `DestinyInventoryItemDefinition` hashes.
-	 * The first drop will be the active drop during the week of the anchor reset, then the next drop the next week,
+	 *  An array of drop table objects (containing all possible drops) or `DestinyInventoryItemDefinition` hashes (for a single drop).
+	 * 
+	 * The first item in the array will be the active drop(s) during the week of the anchor reset, then the next drop the next week,
 	 * and so on until all drops are exhausted. At that point, it cycles back to the first drop.
 	 */
-	masterDrops?: number[];
+	masterDrops?: (Record<number, DeepsightDropTableDropDefinition> | number)[];
 	/**
 	 * `DestinyActivityModifierDefinition` hashes.
 	 * The first challenge will be the active challenge during the week of the anchor reset, then the next challenge the next week,
