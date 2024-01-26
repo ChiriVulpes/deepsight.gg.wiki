@@ -24,5 +24,5 @@ A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
 A list of wallpapers & screenshots for each moment.
 
-**[DeepsightVendorDefinition](./DeepsightVendorDefinition)**
+**[DeepsightVendorDefinition](./DeepsightVendorDefinition)**  
 Details for vendors with rotating stock.
