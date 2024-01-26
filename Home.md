@@ -26,3 +26,6 @@ Details on what items drop from where, down to the encounter, with knowledge of 
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`. (IE, not with weird incorrect names.)
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
 A list of wallpapers & screenshots for each moment.
+### [DeepsightVendorDefinition](./DeepsightVendorDefinition)
+Details for vendors with rotating stock, sourced from a vendors response. All components are mapped to proper spots.
+
