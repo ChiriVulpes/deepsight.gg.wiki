@@ -21,6 +21,9 @@ Drop tables by activity, down to the encounter, including challenge & drop rotat
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 
+**[DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)**
+Weapons & armour from each "moment", deduped and sorted into their respective buckets.
+
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
 A list of wallpapers & screenshots for each moment.
 
