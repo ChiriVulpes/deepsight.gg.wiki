@@ -24,6 +24,8 @@ A moment in time for Destiny 2 — either an expansion, a season, an additional 
 Details on what items drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 ### [DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`. (IE, not with weird incorrect names.)
+### [DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)
+Weapons & armour from each "moment", deduped and sorted into their respective buckets.
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
 A list of wallpapers & screenshots for each moment.
 ### [DeepsightVendorDefinition](./DeepsightVendorDefinition)
