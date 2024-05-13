@@ -12,6 +12,9 @@ Exhaustive enums for all nameable definitions in the Destiny manifest.
 **[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
 Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
 
+**[DeepsightSocketCategorisation](./DeepsightSocketCategorisation)**
+Consistent categorisation of items' sockets based on the plug categorisation.
+
 **[DeepsightMomentDefinition](./DeepsightMomentDefinition)**  
 A moment in time for Destiny 2 — an expansion, a season, an additional DLC, or an event.
 
