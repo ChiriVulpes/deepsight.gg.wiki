@@ -12,7 +12,7 @@ Exhaustive enums for all nameable definitions in the Destiny manifest.
 **[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
 Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
 
-**[DeepsightSocketCategorisation](./DeepsightSocketCategorisation)**
+**[DeepsightSocketCategorisation](./DeepsightSocketCategorisation)**  
 Consistent categorisation of items' sockets based on the plug categorisation.
 
 **[DeepsightMomentDefinition](./DeepsightMomentDefinition)**  
@@ -24,7 +24,7 @@ Drop tables by activity, down to the encounter, including challenge & drop rotat
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 
-**[DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)**
+**[DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)**  
 Weapons & armour from each "moment", deduped and sorted into their respective buckets.
 
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
