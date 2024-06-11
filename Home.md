@@ -28,6 +28,14 @@ Details on what items drop from where, down to the encounter, with knowledge of 
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`. (IE, not with weird incorrect names.)
 ### [DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)
 Weapons & armour from each "moment", deduped and sorted into their respective buckets.
+### [DeepsightAdeptDefinition](./DeepsightAdeptDefinition)
+A list of all adept items, linking to their base version. Includes only items that appear in `DeepsightCollectionsDefinition`.
+### [DeepsightSocketExtendedDefinition](./DeepsightSocketExtendedDefinition)
+Extended/missing information from the Bungie API manifest. Right now, only special "reward" perks for exotic class items.
+### [DeepsightEmblemDefinition](./DeepsightEmblemDefinition)
+All emblem items and their associated display information + a generated `backgroundColor` field from a custom algorithm.
+### [DeepsightStats](./DeepsightStats)
+Miscellaneous global data that isn't explicitly provided by the API, such as the current power floor.
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
 A list of wallpapers & screenshots for each moment.
 ### [DeepsightVendorDefinition](./DeepsightVendorDefinition)
