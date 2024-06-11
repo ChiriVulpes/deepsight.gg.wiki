@@ -33,7 +33,7 @@ A list of all adept items, linking to their base version. Includes only items th
 ### [DeepsightSocketExtendedDefinition](./DeepsightSocketExtendedDefinition)
 Extended/missing information from the Bungie API manifest. Right now, only special "reward" perks for exotic class items.
 ### [DeepsightEmblemDefinition](./DeepsightEmblemDefinition)
-All emblem items and their associated display information + a generated `backgroundColor` field from a custom algorithm.
+All emblem items and their associated display information & a generated `backgroundColor` field from a custom algorithm.
 ### [DeepsightStats](./DeepsightStats)
 Miscellaneous global data that isn't explicitly provided by the API, such as the current power floor.
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
