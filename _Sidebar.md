@@ -27,6 +27,18 @@ A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 **[DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)**  
 Weapons & armour from each "moment", deduped and sorted into their respective buckets.
 
+**[DeepsightAdeptDefinition](./DeepsightAdeptDefinition)**
+Adept weapons & links to their base versions.
+
+**[DeepsightSocketExtendedDefinition](./DeepsightSocketExtendedDefinition)**
+Extended/missing information from the Bungie API manifest for item sockets.
+
+**[DeepsightEmblemDefinition](./DeepsightEmblemDefinition)**
+Emblem items & their display info & auto-generated background colours.
+
+**[DeepsightStats](./DeepsightStats)**
+Miscellaneous global data such as the current power floor.
+
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
 A list of wallpapers & screenshots for each moment.
 
