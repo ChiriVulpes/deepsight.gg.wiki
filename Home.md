@@ -32,6 +32,8 @@ Weapons & armour from each "moment", deduped and sorted into their respective bu
 A list of all adept items, linking to their base version. Includes only items that appear in `DeepsightCollectionsDefinition`.
 ### [DeepsightSocketExtendedDefinition](./DeepsightSocketExtendedDefinition)
 Extended/missing information from the Bungie API manifest. Right now, only special "reward" perks for exotic class items.
+### [DeepsightBreakerTypeDefinition](./DeepsightBreakerTypeDefinition)
+A list of all items and perks that can stun champions. This is not exhaustive, skipping over inconsistent items or perks.
 ### [DeepsightEmblemDefinition](./DeepsightEmblemDefinition)
 All emblem items and their associated display information & a generated `backgroundColor` field from a custom algorithm.
 ### [DeepsightStats](./DeepsightStats)
