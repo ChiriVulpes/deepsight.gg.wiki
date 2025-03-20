@@ -33,6 +33,9 @@ Adept weapons & links to their base versions.
 **[DeepsightSocketExtendedDefinition](./DeepsightSocketExtendedDefinition)**
 Extended/missing information from the Bungie API manifest for item sockets.
 
+**[DeepsightBreakerTypeDefinition](./DeepsightBreakerTypeDefinition)**
+Items and perks that can stun champions.
+
 **[DeepsightEmblemDefinition](./DeepsightEmblemDefinition)**
 Emblem items & their display info & auto-generated background colours.
 
