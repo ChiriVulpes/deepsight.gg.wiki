@@ -11,7 +11,7 @@ declare interface DeepsightBreakerTypeDefinition {
 
 `types` are what most consumers of this manifest are going to want most of the time, as those are disruption, shield pierce, and stagger.
 
-`sources` are for if you want to know what specifically this item uses in order to perform that stun. See below for a list of breaker sources, and their definitions.
+`sources` are for if you want to know what specifically this item uses in order to perform that stun. See below for a list of breaker sources, and [`DeepsightBreakerSourceDefinition`](https://github.com/ChiriVulpes/deepsight.gg/wiki/DeepsightBreakerTypeDefinition#deepsightbreakersourcedefinition) for their definitions.
 
 As an example, here's the definition for The Bombardiers:
 ```json
