@@ -3,12 +3,12 @@
 
 # Types for Typescript developers
 **[Interfaces](./Interfaces)**  
-Interfaces for all the manifests listed below.
+Interfaces for all the definitions listed below.
 
 **[Enums](./Enums)**  
 Exhaustive enums for all nameable definitions in the Destiny manifest.
 
-# Manifests
+# Definitions
 **[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
 Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
 
