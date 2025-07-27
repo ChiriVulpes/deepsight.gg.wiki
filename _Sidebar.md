@@ -36,6 +36,9 @@ Extended/missing information from the Bungie API manifest for item sockets.
 **[DeepsightBreakerTypeDefinition](./DeepsightBreakerTypeDefinition)**
 Items and perks that can stun champions.
 
+**[DeepsightItemDamageTypesDefinition](./DeepsightItemDamageTypesDefinition)**
+A list of items that intrinsically have multiple damage types.
+
 **[DeepsightEmblemDefinition](./DeepsightEmblemDefinition)**
 Emblem items & their display info & auto-generated background colours.
 
