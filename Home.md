@@ -11,11 +11,11 @@ Versioning is handled via [`versions.json`](./Versions).
 
 # Types for Typescript developers
 ### [Interfaces](./Interfaces)
-Interfaces for all the manifests listed below.
+Interfaces for all the definitions listed below.
 ### [Enums](./Enums)
 Exhaustive enums for all nameable definitions in the Destiny manifest.
 
-# Components
+# Definitions
 ### [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
 Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
 ### [DeepsightSocketCategorisation](./DeepsightSocketCategorisation)
