@@ -44,6 +44,3 @@ Miscellaneous global data such as the current power floor.
 
 **[DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)**  
 A list of wallpapers & screenshots for each moment.
-
-**[DeepsightVendorDefinition](./DeepsightVendorDefinition)**  
-Details for vendors with rotating stock.
