@@ -1,6 +1,6 @@
-deepsight.gg provides a number of manifests generated automatically to make development with the Destiny 2 API easier. 
+deepsight.gg provides a number of definitions generated automatically to make development with the Destiny 2 API easier. 
 
-You can access the current manifest versions:
+You can access the current versions of the definitions:
 - Live at `https://deepsight.gg/manifest/*`
 - Via a [git commit](https://github.com/ChiriVulpes/deepsight.gg/tree/manifest), useful for including them as a submodule
 
@@ -15,7 +15,7 @@ Interfaces for all the manifests listed below.
 ### [Enums](./Enums)
 Exhaustive enums for all nameable definitions in the Destiny manifest.
 
-# Manifests
+# Components
 ### [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
 Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
 ### [DeepsightSocketCategorisation](./DeepsightSocketCategorisation)
