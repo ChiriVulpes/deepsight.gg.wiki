@@ -34,12 +34,16 @@ A list of all adept items, linking to their base version. Includes only items th
 Extended/missing information from the Bungie API manifest. Right now, only special "reward" perks for exotic class items.
 ### [DeepsightBreakerTypeDefinition](./DeepsightBreakerTypeDefinition)
 A list of all items and perks that can stun champions. This is not exhaustive, skipping over inconsistent items or perks.
+### [DeepsightItemDamageTypesDefinition](./DeepsightItemDamageTypesDefinition)
+A list of items that intrinsically have multiple damage types, for example exotic weapons that can switch between firing modes.
 ### [DeepsightEmblemDefinition](./DeepsightEmblemDefinition)
 All emblem items and their associated display information & a generated `backgroundColor` field from a custom algorithm.
 ### [DeepsightStats](./DeepsightStats)
 Miscellaneous global data that isn't explicitly provided by the API, such as the current power floor.
 ### [DeepsightWallpaperDefinition](./DeepsightWallpaperDefinition)
 A list of wallpapers & screenshots for each moment.
+
+## Deprecated Definitions
 ### [DeepsightVendorDefinition](./DeepsightVendorDefinition)
-Details for vendors with rotating stock, sourced from a vendors response. All components are mapped to proper spots.
+Details for vendors with rotating stock, sourced from a vendors response. All components are mapped to proper spots. This doesn't currently get updated, don't trust it.
 
