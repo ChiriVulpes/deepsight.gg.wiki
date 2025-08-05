@@ -21,6 +21,9 @@ A moment in time for Destiny 2 — an expansion, a season, an additional DLC, or
 **[DeepsightDropTableDefinition](./DeepsightDropTableDefinition)**  
 Drop tables by activity, down to the encounter, including challenge & drop rotations.
 
+**[DeepsightItemSourceDefinition](./DeepsightItemSourceDefinition)**  
+Mapping items to their sources, with display properties provided for each source.
+
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 
