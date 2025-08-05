@@ -24,6 +24,8 @@ Consistent categorisation of items' sockets based on the plug categorisation of 
 A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event.
 ### [DeepsightDropTableDefinition](./DeepsightDropTableDefinition)
 Details on what items drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
+### [DeepsightItemSourceDefinition](./DeepsightItemSourceDefinition)
+Mapping items to their sources, with display properties provided for each source.
 ### [DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`. (IE, not with weird incorrect names.)
 ### [DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)
