@@ -26,6 +26,8 @@ A moment in time for Destiny 2 — either an expansion, a season, an additional 
 Details on what items drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 ### [DeepsightItemSourceDefinition](./DeepsightItemSourceDefinition)
 Mapping items to their sources, with display properties provided for each source.
+### [DeepsightIconDefinition](./DeepsightIconDefinition)
+Like Bungie's, but for the icons that they provide through that that are still flattened, such as mods.
 ### [DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`. (IE, not with weird incorrect names.)
 ### [DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)
