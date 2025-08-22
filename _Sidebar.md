@@ -24,6 +24,9 @@ Drop tables by activity, down to the encounter, including challenge & drop rotat
 **[DeepsightItemSourceDefinition](./DeepsightItemSourceDefinition)**  
 Mapping items to their sources, with display properties provided for each source.
 
+**[DeepsightIconDefinition](./DeepsightIconDefinition)**
+Like Bungie's, but for the icons that they provide through that that are still flattened.
+
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 
