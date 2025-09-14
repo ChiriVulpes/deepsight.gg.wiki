@@ -27,6 +27,9 @@ Mapping items to their sources, with display properties provided for each source
 **[DeepsightIconDefinition](./DeepsightIconDefinition)**  
 Like Bungie's, but for the icons that they provide through that that are still flattened.
 
+**[DeepsightCatalystDefinition](./DeepsightCatalystDefinition)**
+A definitions file for connecting exotics with their catalyst and related definitions.
+
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 
