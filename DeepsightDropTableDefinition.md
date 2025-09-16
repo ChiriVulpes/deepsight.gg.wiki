@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightDropTableDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightDropTableDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightDropTableDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightDropTableDefinition.json)</sup>  
 Details on what weapons drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 
 As the game's activities aren't very consistent with how they hand out drops, these definitions can cover a lot of different situations, so even with the information it will take a bit to write something that uses it effectively.
