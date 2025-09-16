@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightSocketExtendedDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightSocketExtendedDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightSocketExtendedDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightSocketExtendedDefinition.json)</sup>  
 Extended/missing information from the Bungie API manifest for item sockets. Right now, this is only used for listing the special "reward" perks for exotic class items.
 
 ```ts
