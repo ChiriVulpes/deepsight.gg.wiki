@@ -1,5 +1,5 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/versions.json) // [live on deepsight.gg](https://deepsight.gg/manifest/versions.json)</sup>  
-The individual versions for all manifests. You can update your copies of the deepsight manifests when this file's contents in general change, or you can update specific components when their version numbers change.
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/manifest.json) // [live on deepsight.gg](https://definition.deepsight.gg/manifest.json)</sup>  
+The individual versions for all definitions. You can update your copies of the deepsight definitions when this file's contents in general change, or you can update specific components when their version numbers change.
 
 ```ts
 export declare interface DeepsightManifest {
@@ -12,13 +12,10 @@ export declare interface DeepsightManifest {
 	 */
 	updated: ISOString;
 
-	DeepsightDropTableDefinition: number;
-	DeepsightMomentDefinition: number;
-	DeepsightPlugCategorisation: number;
-	DeepsightWallpaperDefinition: number;
-	DeepsightTierTypeDefinition: number;
-	Enums: number;
-	Interfaces: number;
+	/**
+	 * The version number for each deepsight definitions component. Does not include the `.json`
+	 */
+	['Deepsight${string}']: number;
 
 	/**
 	 * The version of the Destiny manifest the current deepsight manifest supports
