@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightIconDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightIconDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightIconDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightIconDefinition.json)</sup>  
 A companion to the [Bungie API's `DestinyIconDefinition`](https://bungie-net.github.io/#/components/schemas/Destiny.Definitions.Items.DestinyIconDefinition).
 
 When grabbing an icon by its icon hash, first check the DeepsightIconDefinition component — there may be more layers available here.
