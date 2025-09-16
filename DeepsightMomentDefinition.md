@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightMomentDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightMomentDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightMomentDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightMomentDefinition.json)</sup>  
 A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event. All are guaranteed names, descriptions, and icons. These are mostly just definitions for `iconWatermarks`.
 ```ts
 declare interface DeepsightMomentDefinition {
