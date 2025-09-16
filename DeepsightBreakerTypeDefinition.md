@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightBreakerTypeDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightBreakerTypeDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightBreakerTypeDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightBreakerTypeDefinition.json)</sup>  
 A list of all items and perks that can stun champions. This is not exhaustive, skipping over inconsistent items or perks. 
 
 ```ts
