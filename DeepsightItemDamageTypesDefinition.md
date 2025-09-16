@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightItemDamageTypesDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightItemDamageTypesDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightItemDamageTypesDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightItemDamageTypesDefinition.json)</sup>  
 A list of items that intrinsically have multiple damage types, for example exotic weapons that can switch between firing modes.
 
 ```ts
