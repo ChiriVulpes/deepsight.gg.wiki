@@ -30,6 +30,9 @@ Like Bungie's, but for the icons that they provide through that that are still f
 **[DeepsightCatalystDefinition](./DeepsightCatalystDefinition)**  
 A definitions file for connecting exotics with their catalyst and related definitions.
 
+**[DeepsightVariantDefinition](./DeepsightVariantDefinition)**  
+A definitions file for looking up all the different versions of each item.
+
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
 
