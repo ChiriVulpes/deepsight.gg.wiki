@@ -15,7 +15,7 @@ export declare interface DeepsightManifest {
 	/**
 	 * The version number for each deepsight definitions component. Does not include the `.json`
 	 */
-	['Deepsight${string}']: number;
+	[`Deepsight${string}`]: number;
 
 	/**
 	 * The version of the Destiny manifest the current deepsight manifest supports
