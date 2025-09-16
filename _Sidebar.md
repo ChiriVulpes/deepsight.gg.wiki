@@ -1,5 +1,5 @@
 ### [Overview](./Home)
-### [Handling updates/versioning](./Versions)
+### [Handling updates/versioning](./Manifest)
 
 # Types for Typescript developers
 **[Interfaces](./Interfaces)**  
