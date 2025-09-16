@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightCollectionsDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightCollectionsDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightCollectionsDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightCollectionsDefinition.json)</sup>  
 Weapons & armour from each "moment", deduped and sorted into their respective buckets.
 
 ```ts
