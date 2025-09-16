@@ -1,13 +1,13 @@
 deepsight.gg provides a number of definitions generated automatically to make development with the Destiny 2 API easier. 
 
 You can access the current versions of the definitions:
-- Live at `https://deepsight.gg/manifest/*`
-- Via a [git commit](https://github.com/ChiriVulpes/deepsight.gg/tree/manifest), useful for including them as a submodule
+- Live at `https://definition.deepsight.gg/*`
+- Via a [git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/tree/definitions), useful for including them as a submodule
 
 If you use these, please credit and link to [deepsight.gg](https://deepsight.gg)! It's not actually a requirement, but it would be super appreciated!
 
 # Handling updates/versioning
-Versioning is handled via [`versions.json`](./Versions).
+Versioning is handled via [`manifest.json`](./Manifest).
 
 # Types for Typescript developers
 ### [Interfaces](./Interfaces)
