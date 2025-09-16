@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightSocketCategorisation.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightSocketCategorisation.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightSocketCategorisation.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightSocketCategorisation.json)</sup>  
 Consistent categorisation of items' sockets based on the plug categorisation of the plugs listed for the socket.
 
 The current categories & types are [available here](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightPlugCategorisation.ts).
