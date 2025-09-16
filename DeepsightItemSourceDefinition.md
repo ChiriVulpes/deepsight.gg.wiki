@@ -19,6 +19,7 @@ export declare const enum DeepsightItemSourceType {
 	TrialsOfOsiris,
 	ArmsWeekEvent,
 	SolsticeEvent,
+	// note that more are added regularly so this documentation is probably out of date
 }
 
 export declare const enum DeepsightItemSourceCategory {
