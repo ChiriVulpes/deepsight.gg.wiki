@@ -1,4 +1,4 @@
-<sup>[latest git commit](https://github.com/ChiriVulpes/deepsight.gg/blob/manifest/DeepsightWallpaperDefinition.json) // [live on deepsight.gg](https://deepsight.gg/manifest/DeepsightWallpaperDefinition.json)</sup>  
+<sup>[latest git commit](https://github.com/ChiriVulpes/definition.deepsight.gg/blob/definitions/DeepsightWallpaperDefinition.json) // [live on deepsight.gg](https://definition.deepsight.gg/DeepsightWallpaperDefinition.json)</sup>  
 A list of wallpapers & screenshots for each moment. Some moments do not have wallpapers.
 
 ```ts
