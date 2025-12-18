@@ -9,20 +9,20 @@ Interfaces for all the definitions listed below.
 Exhaustive enums for all nameable definitions in the Destiny manifest.
 
 # Definitions
-**[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
-Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
-
-**[DeepsightSocketCategorisation](./DeepsightSocketCategorisation)**  
-Consistent categorisation of items' sockets based on the plug categorisation.
-
 **[DeepsightMomentDefinition](./DeepsightMomentDefinition)**  
 A moment in time for Destiny 2 — an expansion, a season, an additional DLC, or an event.
 
-**[DeepsightDropTableDefinition](./DeepsightDropTableDefinition)**  
-Drop tables by activity, down to the encounter, including challenge & drop rotations.
-
 **[DeepsightItemSourceDefinition](./DeepsightItemSourceDefinition)**  
 Mapping items to their sources, with display properties provided for each source.
+
+**[DeepsightWeaponTypeDefinition](./DeepsightWeaponTypeDefinition)**  
+Display properties for weapon types, and a list of frames for each.
+
+**[DeepsightWeaponFrameDefinition](./DeepsightWeaponFrameDefinition)**  
+Display properties for weapon frames, and a list of weapon types for each.
+
+**[DeepsightWeaponFoundryDefinition](./DeepsightWeaponFoundryDefinition)**  
+Display properties and the overlay image for every weapon foundry.
 
 **[DeepsightIconDefinition](./DeepsightIconDefinition)**  
 Like Bungie's, but for the icons that they provide through that that are still flattened.
@@ -35,6 +35,15 @@ A definitions file for looking up all the different versions of each item.
 
 **[DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)**  
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`.
+
+**[DeepsightPlugCategorisation](./DeepsightPlugCategorisation)**  
+Consistent, complete categorisation of the game's plugs, broken into Categories and Types.
+
+**[DeepsightSocketCategorisation](./DeepsightSocketCategorisation)**  
+Consistent categorisation of items' sockets based on the plug categorisation.
+
+**[DeepsightDropTableDefinition](./DeepsightDropTableDefinition)**  
+Drop tables by activity, down to the encounter, including challenge & drop rotations.
 
 **[DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)**  
 Weapons & armour from each "moment", deduped and sorted into their respective buckets.
