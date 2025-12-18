@@ -16,16 +16,16 @@ Interfaces for all the definitions listed below.
 Exhaustive enums for all nameable definitions in the Destiny manifest.
 
 # Definitions
-### [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
-Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
-### [DeepsightSocketCategorisation](./DeepsightSocketCategorisation)
-Consistent categorisation of items' sockets based on the plug categorisation of the plugs listed for the socket.
 ### [DeepsightMomentDefinition](./DeepsightMomentDefinition)
 A moment in time for Destiny 2 — either an expansion, a season, an additional DLC, or an event.
-### [DeepsightDropTableDefinition](./DeepsightDropTableDefinition)
-Details on what items drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 ### [DeepsightItemSourceDefinition](./DeepsightItemSourceDefinition)
 Mapping items to their sources, with display properties provided for each source.
+### [DeepsightWeaponTypeDefinition](./DeepsightWeaponTypeDefinition)
+Display properties for weapon types hashed by `ItemCategoryHashes`, and a list of frames (`InventoryItemHashes`) for each.
+### [DeepsightWeaponFrameDefinition](./DeepsightWeaponFrameDefinition)
+Display properties for weapon frames hashed by `InventoryItemHashes`, and a list of weapon types (`ItemCategoryHashes`) for each.
+### [DeepsightWeaponFoundryDefinition](./DeepsightWeaponFoundryDefinition)
+Display properties and the overlay image for every weapon foundry.
 ### [DeepsightIconDefinition](./DeepsightIconDefinition)
 Like Bungie's, but for the icons that they provide through that that are still flattened, such as mods.
 ### [DeepsightCatalystDefinition](./DeepsightCatalystDefinition)
@@ -34,6 +34,12 @@ A definitions file for connecting exotics with their catalyst and related defini
 A list of "variant groups" — the different versions of each item — and a lookup table for which group items appear in, if any.
 ### [DeepsightTierTypeDefinition](./DeepsightTierTypeDefinition)
 A better version of the Bungie API's `DestinyItemTierTypeDefinition`. (IE, not with weird incorrect names.)
+### [DeepsightPlugCategorisation](./DeepsightPlugCategorisation)
+Consistent categorisation of 100% of the game's plugs (even really old ones), broken into Categories and Types.
+### [DeepsightSocketCategorisation](./DeepsightSocketCategorisation)
+Consistent categorisation of items' sockets based on the plug categorisation of the plugs listed for the socket.
+### [DeepsightDropTableDefinition](./DeepsightDropTableDefinition)
+Details on what items drop from where, down to the encounter, with knowledge of challenge rotations & drop rotations.
 ### [DeepsightCollectionsDefinition](./DeepsightCollectionsDefinition)
 Weapons & armour from each "moment", deduped and sorted into their respective buckets.
 ### [DeepsightAdeptDefinition](./DeepsightAdeptDefinition)
